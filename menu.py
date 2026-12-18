@@ -463,7 +463,7 @@ def act24():
                 total = total + FARE
                 print(name, "took the priority seat.")
 
-        elif choice == "3":
+        elif choice == "3": 
             name = input("Who is getting off? ")
             if name in passengers:
                 passengers.remove(name)
@@ -786,7 +786,7 @@ while True:
             else:
                 print("Choose a number within the range.")
 
-    if choose == 3:     
+    if choose == 3: #Escape Sequence
         while True:
             print("\nESCAPE SEQUENCE\n\n[1] - Definition\n[2] - Example\n[3] - Try it yourself!\n[4] - Back to menu")
             sub21 = int(input("Where do you want to start? -->  "))
